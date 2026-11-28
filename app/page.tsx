@@ -60,6 +60,7 @@ export default function Page() {
 
       <section className="hero">
         <Ridge />
+        <div className="terrain-hint" aria-hidden="true">🗺️ Move over the terrain · Click to drop patrol waypoints</div>
         <div className="heroText">
           <p className="small">Move over the terrain. Click to drop patrol waypoints.</p>
           <h1>{me.name}</h1>
